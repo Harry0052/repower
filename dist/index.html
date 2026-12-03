@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Inspect public transformer design references and identify the evidence still needed for an engineering review.">
+<link rel="stylesheet" href="./styles.css">
+<title>RePower | Transformer document screen</title>
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<header><div class="shell top">
+<a class="brand" href="./"><span class="mark" aria-hidden="true">R</span> RePower</a>
+<span class="tag">Reference explorer</span>
+</div></header>
+<main class="shell">
+<section class="intro" aria-labelledby="intro">
+<p class="eyebrow">Records review / 01</p>
+<h1 id="intro">What do the records<br>actually support?</h1>
+<p class="lead">Compare published nameplate markings and see which documents are still missing. A match is not a recommendation to reuse, install, or energize equipment.</p>
+<a id="source" href="https://www1.eere.energy.gov/buildings/appliance_standards/pdfs/dt_nopm_tsd.pdf#page=8">U.S. Department of Energy · Table 1-A.3.1</a>
+</section>
+<div class="workspace">
+<section class="panel controls" aria-labelledby="selection">
+<p class="eyebrow">Inputs</p><h2 id="selection">Select references</h2>
+<p>Single-phase, liquid-immersed design lines. These are public engineering examples, not an equipment inventory.</p>
+<form id="form">
+<label for="record">Published record</label><select id="record" required></select>
+<label for="profile">Comparison profile</label><select id="profile" required></select>
+<label for="primary">Optional primary marking</label>
+<div class="fields"><input id="primary" type="text" inputmode="decimal" maxlength="10" aria-describedby="primary-hint"><select id="voltageunit" aria-label="Voltage unit"><option>V</option><option>kV</option></select></div>
+<p class="muted" id="primary-hint">Leave blank to use the chosen profile. A different unit alone does not create a mismatch.</p>
+<label for="asof">Review as-of date</label><input type="date" id="asof" required>
+<button type="submit">Update packet</button>
+</form>
+</section>
+<section class="panel output" aria-labelledby="packet">
+<p class="eyebrow">Results</p><h2 id="packet">Review packet</h2>
+<p role="status" class="status" id="status">Loading published references...</p>
+<p role="alert" id="message"></p>
+<div class="scroll"><table><caption>Declared markings only</caption>
+<thead><tr><th scope="col">Field</th><th scope="col">Record</th><th scope="col">Profile</th><th scope="col">Result</th></tr></thead>
+<tbody id="checks"></tbody></table></div>
+<h3>Asset evidence</h3>
+<p class="muted">The DOE publication describes design lines, not individual asset condition or custody.</p>
+<ul id="docs"></ul>
+<div class="actions"><button class="secondary" id="csv" type="button" disabled>Download CSV</button>
+<button class="secondary" id="json" type="button" disabled>Download JSON</button></div>
+</section>
+</div>
+</main>
+<footer class="shell">Document screening only · No data is uploaded · No installation, condition, or compliance decision</footer>
+</body>
+</html>
