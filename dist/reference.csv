@@ -1,4 +1,0 @@
-id,family,rating_kva,frequency_hz,primary_v,secondary_v
-DOE-DL1,liquid-immersed-single-phase,50,60,14400,240/120
-DOE-DL2,liquid-immersed-single-phase,25,60,14400,120/240
-DOE-DL3,liquid-immersed-single-phase,500,60,14400,277

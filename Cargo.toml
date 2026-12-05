@@ -1,7 +1,23 @@
 [package]
 name = "repower"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 rust-version = "1.70"
 license = "MIT"
-description = "Bounded offline comparison of public declared transformer reference records"
+description = "Screen a declared distribution-transformer efficiency against the codified U.S. floors"
+publish = false
+
+[lib]
+name = "repower"
+path = "src/lib.rs"
+crate-type = ["rlib", "cdylib"]
+
+[[bin]]
+name = "repower"
+path = "src/main.rs"
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = "s"
+panic = "abort"

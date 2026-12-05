@@ -1,16 +1,30 @@
 name: CI
-on: [push, pull_request]
+on:
+  push:
+  pull_request:
 permissions:
   contents: read
 jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc
+        with:
+          toolchain: 1.83.0
+          targets: wasm32-unknown-unknown
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: "22"
-      - run: node --check dist/app.mjs
-      - run: node --experimental-test-coverage --test tests/*.test.mjs
-      - run: cargo test --offline
-      - run: cargo build --release --offline
+      - name: Install the PDF extractor used only to re-check the pinned DOE file
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - name: Re-extract the pinned sources and diff the CSVs
+        run: python3 scripts/extract_sources.py --check
+      - name: Test and rebuild the catalog
+        run: |
+          cargo test --offline
+          cargo run --offline --quiet -- check dist/catalog.json
+          cargo build --offline --lib --release --target wasm32-unknown-unknown
+          cp target/wasm32-unknown-unknown/release/repower.wasm dist/repower.wasm
+      - name: Test the page against the fresh engine module
+        run: node --test tests/*.test.mjs

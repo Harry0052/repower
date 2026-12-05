@@ -1,0 +1,4 @@
+id,sha256,bytes,retrieved,url,licence,title
+ecfr,a81c36b25e66fe6aba10dd973139ba2e7ad606d73017504855b7062df4baa5af,52834,2025-12-01,https://www.ecfr.gov/api/versioner/v1/full/2025-12-01/title-10.xml?part=431&section=431.196,"US government work, public domain (17 USC 105)","10 CFR 431.196, eCFR version dated 2025-12-01"
+eia,4fc40d70058d842c9b3c91232898c772bee2b55d7d84d9fc2f5ce58f124ef198,13553,2026-12-04,https://www.eia.gov/electricity/annual/xls/epa_01_03.xlsx,"US government work, public domain. Acknowledge EIA and the publication.","EIA Electric Power Annual Table 1.3, Supply and Disposition of Electricity, 2015 through 2025"
+doe,f59da31e7e41ae23acdb9974aca8daa8e3fcff4723b8916a0f1e8de39f3f8f53,449069,2012-05-29,https://www1.eere.energy.gov/buildings/appliance_standards/pdfs/dt_nopm_tsd.pdf,"US government work, public domain (17 USC 105)","DOE supplemental post-NOPR analysis for distribution transformers, 29 May 2012"
