@@ -3,52 +3,136 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Inspect public transformer design references and identify the evidence still needed for an engineering review.">
+<meta name="description" content="RePower screens a declared distribution-transformer efficiency against the floors in 10 CFR 431.196, using the full codified tables, a DOE shipment table, and EIA electricity losses.">
+<title>RePower · Distribution transformer floors</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23142824'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='16' fill='%23b7e4d8' font-family='sans-serif'%3ER%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="./styles.css">
-<title>RePower | Transformer document screen</title>
 <script type="module" src="./app.mjs"></script>
 </head>
 <body>
-<header><div class="shell top">
-<a class="brand" href="./"><span class="mark" aria-hidden="true">R</span> RePower</a>
-<span class="tag">Reference explorer</span>
-</div></header>
+<a class="skip" href="#screen">Skip to the screen</a>
+<header>
+  <div class="shell bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">R</span> RePower</a>
+    <p class="tag">Standards screen · Rust engine</p>
+  </div>
+</header>
 <main class="shell">
-<section class="intro" aria-labelledby="intro">
-<p class="eyebrow">Records review / 01</p>
-<h1 id="intro">What do the records<br>actually support?</h1>
-<p class="lead">Compare published nameplate markings and see which documents are still missing. A match is not a recommendation to reuse, install, or energize equipment.</p>
-<a id="source" href="https://www1.eere.energy.gov/buildings/appliance_standards/pdfs/dt_nopm_tsd.pdf#page=8">U.S. Department of Energy · Table 1-A.3.1</a>
-</section>
-<div class="workspace">
-<section class="panel controls" aria-labelledby="selection">
-<p class="eyebrow">Inputs</p><h2 id="selection">Select references</h2>
-<p>Single-phase, liquid-immersed design lines. These are public engineering examples, not an equipment inventory.</p>
-<form id="form">
-<label for="record">Published record</label><select id="record" required></select>
-<label for="profile">Comparison profile</label><select id="profile" required></select>
-<label for="primary">Optional primary marking</label>
-<div class="fields"><input id="primary" type="text" inputmode="decimal" maxlength="10" aria-describedby="primary-hint"><select id="voltageunit" aria-label="Voltage unit"><option>V</option><option>kV</option></select></div>
-<p class="muted" id="primary-hint">Leave blank to use the chosen profile. A different unit alone does not create a mismatch.</p>
-<label for="asof">Review as-of date</label><input type="date" id="asof" required>
-<button type="submit">Update packet</button>
-</form>
-</section>
-<section class="panel output" aria-labelledby="packet">
-<p class="eyebrow">Results</p><h2 id="packet">Review packet</h2>
-<p role="status" class="status" id="status">Loading published references...</p>
-<p role="alert" id="message"></p>
-<div class="scroll"><table><caption>Declared markings only</caption>
-<thead><tr><th scope="col">Field</th><th scope="col">Record</th><th scope="col">Profile</th><th scope="col">Result</th></tr></thead>
-<tbody id="checks"></tbody></table></div>
-<h3>Asset evidence</h3>
-<p class="muted">The DOE publication describes design lines, not individual asset condition or custody.</p>
-<ul id="docs"></ul>
-<div class="actions"><button class="secondary" id="csv" type="button" disabled>Download CSV</button>
-<button class="secondary" id="json" type="button" disabled>Download JSON</button></div>
-</section>
-</div>
+  <section class="hero" aria-labelledby="title">
+    <p class="kicker">Public record · not a certification</p>
+    <h1 id="title">A larger unit is allowed to be less efficient.</h1>
+    <div class="pair" id="pair" aria-live="polite">
+      <p class="loading">Loading the catalog the Rust engine wrote…</p>
+    </div>
+    <div id="slope" class="slope"></div>
+    <p class="finding" id="finding"></p>
+    <ul class="stats" id="stats"></ul>
+  </section>
+
+  <section class="panel" id="screen" aria-labelledby="screen-title">
+    <div class="panel-head">
+      <p class="kicker">Screen</p>
+      <h2 id="screen-title">Check a declared efficiency</h2>
+    </div>
+    <div class="work">
+      <form id="form">
+        <label for="class">Equipment</label>
+        <select id="class">
+          <option value="liquid">Liquid-immersed</option>
+          <option value="lv-dry">Low-voltage dry-type</option>
+          <option value="mv-dry">Medium-voltage dry-type</option>
+        </select>
+        <label for="phase">Phase</label>
+        <select id="phase">
+          <option value="3">Three-phase</option>
+          <option value="1">Single-phase</option>
+        </select>
+        <div id="bil-wrap" hidden>
+          <label for="bil">Basic impulse level</label>
+          <select id="bil">
+            <option value="1">20–45 kV</option>
+            <option value="2">46–95 kV</option>
+            <option value="3">96 kV and above</option>
+          </select>
+        </div>
+        <label class="check" for="submersible"><input id="submersible" type="checkbox"> Submersible liquid-immersed unit</label>
+        <label for="asof">Manufacture date</label>
+        <input id="asof" type="date" required value="2029-04-23" min="2007-01-01" max="2040-12-31">
+        <div class="presets">
+          <button type="button" id="preset-future" class="secondary">23 Apr 2029 floor</button>
+          <button type="button" id="preset-today" class="secondary">In force 4 Dec 2026</button>
+        </div>
+        <label for="kva">Nameplate kVA</label>
+        <input id="kva" inputmode="decimal" autocomplete="off" required value="500" maxlength="8">
+        <label for="efficiency">Declared efficiency (%) <span class="optional">optional</span></label>
+        <input id="efficiency" inputmode="decimal" autocomplete="off" placeholder="99.40" maxlength="8" aria-describedby="eff-hint">
+        <p class="hint" id="eff-hint">Leave blank to see only the published floor. A value between listed kVA ratings is interpolated, as the regulation directs. Nothing is extrapolated.</p>
+        <button type="submit">Update screen</button>
+      </form>
+      <div class="result">
+        <p class="status" id="status" role="status">Waiting for the engine.</p>
+        <p class="message" id="message" role="alert"></p>
+        <dl id="metrics"></dl>
+        <div class="actions">
+          <button type="button" class="secondary" id="csv" disabled>Download CSV</button>
+          <button type="button" class="secondary" id="json" disabled>Download JSON</button>
+        </div>
+      </div>
+    </div>
+    <div class="scroll">
+      <table>
+        <caption id="series-caption">Floors in the selected series</caption>
+        <thead>
+          <tr><th scope="col">kVA</th><th scope="col">Minimum efficiency</th><th scope="col">Allowed loss at the test load</th><th scope="col">Step</th></tr>
+        </thead>
+        <tbody id="series"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="ship-title">
+    <div class="panel-head">
+      <p class="kicker">DOE table 1-A.7.1 · 2009</p>
+      <h2 id="ship-title">What that shipment table actually counted</h2>
+    </div>
+    <p class="lede" id="ship-lede"></p>
+    <div id="bars" class="bars"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="eia-title">
+    <div class="panel-head">
+      <p class="kicker">EIA Electric Power Annual Table 1.3</p>
+      <h2 id="eia-title">Grid losses are a different number</h2>
+    </div>
+    <p class="lede" id="eia-lede"></p>
+    <div id="eia" class="bars"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="line-title">
+    <div class="panel-head">
+      <p class="kicker">DOE supplemental analysis · 29 May 2012</p>
+      <h2 id="line-title">Five representative design lines</h2>
+    </div>
+    <p class="lede" id="line-lede"></p>
+    <div class="scroll">
+      <table>
+        <caption>Representative units extracted from the supplemental PDF</caption>
+        <thead>
+          <tr><th scope="col">Line</th><th scope="col">kVA</th><th scope="col">Phase</th><th scope="col">Primary</th><th scope="col">Secondary</th><th scope="col">BIL</th><th scope="col">Modeled levels</th></tr>
+        </thead>
+        <tbody id="lines"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel sources" aria-labelledby="source-title">
+    <h2 id="source-title">Sources</h2>
+    <ul id="sources"></ul>
+  </section>
 </main>
-<footer class="shell">Document screening only · No data is uploaded · No installation, condition, or compliance decision</footer>
+<footer class="shell">
+  <p>Document screening only. A match to a published floor is not permission to install, energize, or accept equipment.</p>
+</footer>
+<noscript><p class="shell noscript">This page needs JavaScript to read the catalog. No numbers are drawn without it.</p></noscript>
 </body>
 </html>

@@ -1,0 +1,9 @@
+{
+  "standard_rows": 380,
+  "eia_rows": 11,
+  "design_lines": 5,
+  "design_line_levels": 38,
+  "shipment_rows": 27,
+  "shipment_numeric_rows": 24,
+  "shipment_unreported_rows": 3
+}

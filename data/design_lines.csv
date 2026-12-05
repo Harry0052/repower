@@ -1,0 +1,6 @@
+id,kva,phase,frequency_hz,primary_marking,secondary_marking,bil_kv,tank
+DOE-DL1,50,single,60,14400,240/120,95,rectangular
+DOE-DL2,25,single,60,14400,120/240,125,round
+DOE-DL3,500,single,60,14400,277,150,
+DOE-DL4,150,three,60,12470Y/7200,208Y/120,95,
+DOE-DL5,1500,three,60,24940GrdY/14400,480Y/277,125,

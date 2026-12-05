@@ -1,0 +1,22 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-json
+      - id: check-added-large-files
+        args: ["--maxkb=1024"]
+  - repo: local
+    hooks:
+      - id: extract-check
+        name: pinned sources still extract to the committed CSVs
+        entry: python3 scripts/extract_sources.py --check
+        language: system
+        pass_filenames: false
+      - id: node-tests
+        name: page and engine tests
+        entry: node --test tests/engine.test.mjs
+        language: system
+        pass_filenames: false

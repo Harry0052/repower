@@ -1,0 +1,1278 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<DIV8 N="431.196" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-10/section-431.196&quot;,&quot;citation&quot;:&quot;10 CFR 431.196&quot;}">
+<HEAD>§ 431.196 Energy conservation standards and their effective dates.</HEAD>
+<P>(a) <I>Low-Voltage Dry-Type Distribution Transformers.</I> (1) The efficiency of a low-voltage, dry-type distribution transformer manufactured on or after January 1, 2007, but before January 1, 2016, shall be no less than that required for the applicable kVA rating in the table below. Low-voltage dry-type distribution transformers with kVA ratings not appearing in the table shall have their minimum efficiency level determined by linear interpolation of the kVA and efficiency values immediately above and below that kVA rating.</P>
+<DIV width="100%"><DIV class="gpotbl_div">
+<TABLE border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<THEAD>
+<TR>
+<TH colspan="2" class="center border-top-single border-bottom-single border-right-double">Single-phase</TH>
+<TH colspan="2" class="center border-top-single border-bottom-single">Three-phase</TH>
+</TR>
+<TR>
+<TH class="center border-bottom-single border-right-single">kVA</TH>
+<TH class="center border-bottom-single border-right-double">%</TH>
+<TH class="center border-bottom-single border-right-single">kVA</TH>
+<TH class="center border-bottom-single">%</TH>
+</TR>
+</THEAD>
+<TBODY>
+<TR>
+<TD class="left border-right-single">15</TD>
+<TD class="right border-right-double">97.7</TD>
+<TD class="left border-right-single">15</TD>
+<TD class="right">97.0</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">25</TD>
+<TD class="right border-right-double">98.0</TD>
+<TD class="left border-right-single">30</TD>
+<TD class="right">97.5</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">37.5</TD>
+<TD class="right border-right-double">98.2</TD>
+<TD class="left border-right-single">45</TD>
+<TD class="right">97.7</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">50</TD>
+<TD class="right border-right-double">98.3</TD>
+<TD class="left border-right-single">75</TD>
+<TD class="right">98.0</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">75</TD>
+<TD class="right border-right-double">98.5</TD>
+<TD class="left border-right-single">112.5</TD>
+<TD class="right">98.2</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">100</TD>
+<TD class="right border-right-double">98.6</TD>
+<TD class="left border-right-single">150</TD>
+<TD class="right">98.3</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">167</TD>
+<TD class="right border-right-double">98.7</TD>
+<TD class="left border-right-single">225</TD>
+<TD class="right">98.5</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">250</TD>
+<TD class="right border-right-double">98.8</TD>
+<TD class="left border-right-single">300</TD>
+<TD class="right">98.6</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">333</TD>
+<TD class="right border-right-double">98.9</TD>
+<TD class="left border-right-single">500</TD>
+<TD class="right">98.7</TD>
+</TR>
+<TR>
+<TD class="left border-right-single"> </TD>
+<TD class="right border-right-double"></TD>
+<TD class="left border-right-single">750</TD>
+<TD class="right">98.8</TD>
+</TR>
+<TR>
+<TD class="left border-bottom-single border-right-single"> </TD>
+<TD class="right border-bottom-single border-right-double"></TD>
+<TD class="left border-bottom-single border-right-single">1000</TD>
+<TD class="right border-bottom-single">98.9</TD>
+</TR>
+</TBODY>
+</TABLE>
+</DIV></DIV>
+<NOTE>
+<HED>Note 1 to paragraph (<E T="01">a</E>)(1):</HED>
+<P>All efficiency values are at 35 percent per-unit load.</P></NOTE>
+<P>(2) The efficiency of a low-voltage, dry-type distribution transformer manufactured on or after January 1, 2016, but before April 23, 2029, shall be no less than that required for the applicable kVA rating in the following table. Low-voltage dry-type distribution transformers with kVA ratings not appearing in the table shall have their minimum efficiency level determined by linear interpolation of the kVA and efficiency values immediately above and below that kVA rating.</P>
+<DIV width="100%"><DIV class="gpotbl_div">
+<TABLE border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<CAPTION><P class="title">Table 2 to Paragraph (<E T="01">a</E>)(1)</P></CAPTION>
+<THEAD>
+<TR>
+<TH colspan="2" class="center border-top-single border-bottom-single border-right-double">Single-phase</TH>
+<TH colspan="2" class="center border-top-single border-bottom-single">Three-phase</TH>
+</TR>
+<TR>
+<TH class="center border-bottom-single border-right-single">kVA</TH>
+<TH class="center border-bottom-single border-right-double"> </TH>
+<TH class="center border-bottom-single border-right-single">kVA</TH>
+<TH class="center border-bottom-single"> </TH>
+</TR>
+</THEAD>
+<TBODY>
+<TR>
+<TD class="right border-right-single">15</TD>
+<TD class="right border-right-double">97.70</TD>
+<TD class="right border-right-single">15</TD>
+<TD class="right">97.89</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">25</TD>
+<TD class="right border-right-double">98.00</TD>
+<TD class="right border-right-single">30</TD>
+<TD class="right">98.23</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">37.5</TD>
+<TD class="right border-right-double">98.20</TD>
+<TD class="right border-right-single">45</TD>
+<TD class="right">98.40</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">50</TD>
+<TD class="right border-right-double">98.30</TD>
+<TD class="right border-right-single">75</TD>
+<TD class="right">98.60</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">75</TD>
+<TD class="right border-right-double">98.50</TD>
+<TD class="right border-right-single">112.5</TD>
+<TD class="right">98.74</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">100</TD>
+<TD class="right border-right-double">98.60</TD>
+<TD class="right border-right-single">150</TD>
+<TD class="right">98.83</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">167</TD>
+<TD class="right border-right-double">98.70</TD>
+<TD class="right border-right-single">225</TD>
+<TD class="right">98.94</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">250</TD>
+<TD class="right border-right-double">98.80</TD>
+<TD class="right border-right-single">300</TD>
+<TD class="right">99.02</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">333</TD>
+<TD class="right border-right-double">98.90</TD>
+<TD class="right border-right-single">500</TD>
+<TD class="right">99.14</TD>
+</TR>
+<TR>
+<TD class="right border-right-single"> </TD>
+<TD class="right border-right-double"></TD>
+<TD class="right border-right-single">750</TD>
+<TD class="right">99.23</TD>
+</TR>
+<TR>
+<TD class="right border-bottom-single border-right-single"> </TD>
+<TD class="right border-bottom-single border-right-double"></TD>
+<TD class="right border-bottom-single border-right-single">1000</TD>
+<TD class="right border-bottom-single">99.28
+</TD>
+</TR>
+</TBODY>
+<TFOOT><TR><TD colspan="4"><strong class="minor-caps">Note:</strong> All efficiency values are at 35 percent of nameplate-rated load, determined according to the DOE Test Method for Measuring the Energy Consumption of Distribution Transformers under appendix A to this subpart K.</TD></TR></TFOOT></TABLE>
+</DIV></DIV>
+<P>(3) The efficiency of a low-voltage dry-type distribution transformer manufactured on or after April 23, 2029, shall be no less than that required for their kVA rating in the following table. Low-voltage dry-type distribution transformers with kVA ratings not appearing in the table shall have their minimum efficiency level determined by linear interpolation of the kVA and efficiency values immediately above and below that kVA rating.</P>
+<DIV width="100%"><DIV class="gpotbl_div">
+<TABLE border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<CAPTION><P class="title">Table 3 to Paragraph (<E T="01">a</E>)(3)</P></CAPTION>
+<THEAD>
+<TR>
+<TH colspan="2" class="center border-top-single border-bottom-single border-right-double">Single-phase</TH>
+<TH colspan="2" class="center border-top-single border-bottom-single">Three-phase</TH>
+</TR>
+<TR>
+<TH class="center border-bottom-single border-right-single">kVA</TH>
+<TH class="center border-bottom-single border-right-double">Efficiency
+<br></br>(%)</TH>
+<TH class="center border-bottom-single border-right-single">kVA</TH>
+<TH class="center border-bottom-single">Efficiency
+<br></br>(%)</TH>
+</TR>
+</THEAD>
+<TBODY>
+<TR>
+<TD class="right border-right-single">15</TD>
+<TD class="right border-right-double">98.39</TD>
+<TD class="right border-right-single">15</TD>
+<TD class="right">98.31</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">25</TD>
+<TD class="right border-right-double">98.60</TD>
+<TD class="right border-right-single">30</TD>
+<TD class="right">98.58</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">37.5</TD>
+<TD class="right border-right-double">98.74</TD>
+<TD class="right border-right-single">45</TD>
+<TD class="right">98.72</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">50</TD>
+<TD class="right border-right-double">98.81</TD>
+<TD class="right border-right-single">75</TD>
+<TD class="right">98.88</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">75</TD>
+<TD class="right border-right-double">98.95</TD>
+<TD class="right border-right-single">112.5</TD>
+<TD class="right">98.99</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">100</TD>
+<TD class="right border-right-double">99.02</TD>
+<TD class="right border-right-single">150</TD>
+<TD class="right">99.06</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">167</TD>
+<TD class="right border-right-double">99.09</TD>
+<TD class="right border-right-single">225</TD>
+<TD class="right">99.15</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">250</TD>
+<TD class="right border-right-double">99.16</TD>
+<TD class="right border-right-single">300</TD>
+<TD class="right">99.22</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">333</TD>
+<TD class="right border-right-double">99.23</TD>
+<TD class="right border-right-single">500</TD>
+<TD class="right">99.31</TD>
+</TR>
+<TR>
+<TD class="right border-right-single"> </TD>
+<TD class="right border-right-double"></TD>
+<TD class="right border-right-single">750</TD>
+<TD class="right">99.38</TD>
+</TR>
+<TR>
+<TD class="right border-bottom-single border-right-single"> </TD>
+<TD class="right border-bottom-single border-right-double"></TD>
+<TD class="right border-bottom-single border-right-single">1000</TD>
+<TD class="right border-bottom-single">99.42
+</TD>
+</TR>
+</TBODY>
+<TFOOT><TR><TD colspan="4"><strong class="minor-caps">Note:</strong> All efficiency values are at 35 percent of nameplate-rated load, determined according to the DOE Test Method for Measuring the Energy Consumption of Distribution Transformers under appendix A to this subpart K.</TD></TR></TFOOT></TABLE>
+</DIV></DIV>
+<P>(b) <I>Liquid-Immersed Distribution Transformers.</I> (1) The efficiency of a liquid-immersed distribution transformer manufactured on or after January 1, 2010, but before January 1, 2016, shall be no less than that required for their kVA rating in the table below. Liquid-immersed distribution transformers with kVA ratings not appearing in the table shall have their minimum efficiency level determined by linear interpolation of the kVA and efficiency values immediately above and below that kVA rating.</P>
+<DIV width="100%"><DIV class="gpotbl_div">
+<TABLE border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<THEAD>
+<TR>
+<TH colspan="2" class="center border-top-single border-bottom-single border-right-double">Single-phase</TH>
+<TH colspan="2" class="center border-top-single border-bottom-single">Three-phase</TH>
+</TR>
+<TR>
+<TH class="center border-bottom-single border-right-single">kVA</TH>
+<TH class="center border-bottom-single border-right-double">Efficiency<br></br>(%)</TH>
+<TH class="center border-bottom-single border-right-single">kVA</TH>
+<TH class="center border-bottom-single">Efficiency<br></br>(%)</TH>
+</TR>
+</THEAD>
+<TBODY>
+<TR>
+<TD class="left border-right-single">10</TD>
+<TD class="right border-right-double">98.62</TD>
+<TD class="left border-right-single">15</TD>
+<TD class="right">98.36</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">15</TD>
+<TD class="right border-right-double">98.76</TD>
+<TD class="left border-right-single">30</TD>
+<TD class="right">98.62</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">25</TD>
+<TD class="right border-right-double">98.91</TD>
+<TD class="left border-right-single">45</TD>
+<TD class="right">98.76</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">37.5</TD>
+<TD class="right border-right-double">99.01</TD>
+<TD class="left border-right-single">75</TD>
+<TD class="right">98.91</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">50</TD>
+<TD class="right border-right-double">99.08</TD>
+<TD class="left border-right-single">112.5</TD>
+<TD class="right">99.01</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">75</TD>
+<TD class="right border-right-double">99.17</TD>
+<TD class="left border-right-single">150</TD>
+<TD class="right">99.08</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">100</TD>
+<TD class="right border-right-double">99.23</TD>
+<TD class="left border-right-single">225</TD>
+<TD class="right">99.17</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">167</TD>
+<TD class="right border-right-double">99.25</TD>
+<TD class="left border-right-single">300</TD>
+<TD class="right">99.23</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">250</TD>
+<TD class="right border-right-double">99.32</TD>
+<TD class="left border-right-single">500</TD>
+<TD class="right">99.25</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">333</TD>
+<TD class="right border-right-double">99.36</TD>
+<TD class="left border-right-single">750</TD>
+<TD class="right">99.32</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">500</TD>
+<TD class="right border-right-double">99.42</TD>
+<TD class="left border-right-single">1000</TD>
+<TD class="right">99.36</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">667</TD>
+<TD class="right border-right-double">99.46</TD>
+<TD class="left border-right-single">1500</TD>
+<TD class="right">99.42</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">833</TD>
+<TD class="right border-right-double">99.49</TD>
+<TD class="left border-right-single">2000</TD>
+<TD class="right">99.46</TD>
+</TR>
+<TR>
+<TD class="left border-bottom-single border-right-single"> </TD>
+<TD class="right border-bottom-single border-right-double"></TD>
+<TD class="left border-bottom-single border-right-single">2500</TD>
+<TD class="right border-bottom-single">99.49</TD>
+</TR>
+</TBODY>
+</TABLE>
+</DIV></DIV>
+<NOTE>
+<HED>Note 3 to paragraph (<E T="01">b</E>)(1):</HED>
+<P>All efficiency values are at 50 percent per-unit load.</P></NOTE>
+<P>(2) The efficiency of a liquid-immersed distribution transformer, including submersible distribution transformers, manufactured on or after January 1, 2016, but before April 23, 2029, shall be no less than that required for their kVA rating in the following table. Liquid-immersed distribution transformers, including submersible distribution transformers, with kVA ratings not appearing in the table shall have their minimum efficiency level determined by linear interpolation of the kVA and efficiency values immediately above and below that kVA rating.</P>
+<DIV width="100%"><DIV class="gpotbl_div">
+<TABLE border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<CAPTION><P class="title">Table 5 to Paragraph (<E T="01">b</E>)(2)</P></CAPTION>
+<THEAD>
+<TR>
+<TH colspan="2" class="center border-top-single border-bottom-single border-right-double">Single-phase</TH>
+<TH colspan="2" class="center border-top-single border-bottom-single">Three-phase</TH>
+</TR>
+<TR>
+<TH class="center border-bottom-single border-right-single">kVA</TH>
+<TH class="center border-bottom-single border-right-double">Efficiency
+<br></br>(%)</TH>
+<TH class="center border-bottom-single border-right-single">kVA</TH>
+<TH class="center border-bottom-single">Efficiency
+<br></br>(%)</TH>
+</TR>
+</THEAD>
+<TBODY>
+<TR>
+<TD class="right border-right-single">10</TD>
+<TD class="right border-right-double">98.70</TD>
+<TD class="right border-right-single">15</TD>
+<TD class="right">98.65</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">15</TD>
+<TD class="right border-right-double">98.82</TD>
+<TD class="right border-right-single">30</TD>
+<TD class="right">98.83</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">25</TD>
+<TD class="right border-right-double">98.95</TD>
+<TD class="right border-right-single">45</TD>
+<TD class="right">98.92</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">37.5</TD>
+<TD class="right border-right-double">99.05</TD>
+<TD class="right border-right-single">75</TD>
+<TD class="right">99.03</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">50</TD>
+<TD class="right border-right-double">99.11</TD>
+<TD class="right border-right-single">112.5</TD>
+<TD class="right">99.11</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">75</TD>
+<TD class="right border-right-double">99.19</TD>
+<TD class="right border-right-single">150</TD>
+<TD class="right">99.16</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">100</TD>
+<TD class="right border-right-double">99.25</TD>
+<TD class="right border-right-single">225</TD>
+<TD class="right">99.23</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">167</TD>
+<TD class="right border-right-double">99.33</TD>
+<TD class="right border-right-single">300</TD>
+<TD class="right">99.27</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">250</TD>
+<TD class="right border-right-double">99.39</TD>
+<TD class="right border-right-single">500</TD>
+<TD class="right">99.35</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">333</TD>
+<TD class="right border-right-double">99.43</TD>
+<TD class="right border-right-single">750</TD>
+<TD class="right">99.40</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">500</TD>
+<TD class="right border-right-double">99.49</TD>
+<TD class="right border-right-single">1000</TD>
+<TD class="right">99.43</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">667</TD>
+<TD class="right border-right-double">99.52</TD>
+<TD class="right border-right-single">1500</TD>
+<TD class="right">99.48</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">833</TD>
+<TD class="right border-right-double">99.55</TD>
+<TD class="right border-right-single">2000</TD>
+<TD class="right">99.51</TD>
+</TR>
+<TR>
+<TD class="right border-bottom-single border-right-single"> </TD>
+<TD class="right border-bottom-single border-right-double"></TD>
+<TD class="right border-bottom-single border-right-single">2500</TD>
+<TD class="right border-bottom-single">99.53
+</TD>
+</TR>
+</TBODY>
+<TFOOT><TR><TD colspan="4"><strong class="minor-caps">Note:</strong> All efficiency values are at 50 percent of nameplate-rated load, determined according to the DOE Test—Procedure, appendix A to this subpart K.</TD></TR></TFOOT></TABLE>
+</DIV></DIV>
+<P>(3) The efficiency of a liquid-immersed distribution transformer, that is not a submersible distribution transformer, manufactured on or after April 23, 2029, shall be no less than that required for their kVA rating in the following table. Liquid-immersed distribution transformers with kVA ratings not appearing in the table shall have their minimum efficiency level determined by linear interpolation of the kVA and efficiency values immediately above and below that kVA rating.</P>
+<DIV width="100%"><DIV class="gpotbl_div">
+<TABLE border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<CAPTION><P class="title">Table 6 to Paragraph (<E T="01">b</E>)(3)</P></CAPTION>
+<THEAD>
+<TR>
+<TH colspan="2" class="center border-top-single border-bottom-single border-right-double">Single-phase</TH>
+<TH colspan="2" class="center border-top-single border-bottom-single">Three-phase</TH>
+</TR>
+<TR>
+<TH class="center border-bottom-single border-right-single">kVA</TH>
+<TH class="center border-bottom-single border-right-double">Efficiency
+<br></br>(%)</TH>
+<TH class="center border-bottom-single border-right-single">kVA</TH>
+<TH class="center border-bottom-single">Efficiency
+<br></br>(%)</TH>
+</TR>
+</THEAD>
+<TBODY>
+<TR>
+<TD class="right border-right-single">10</TD>
+<TD class="right border-right-double">98.77</TD>
+<TD class="right border-right-single">15</TD>
+<TD class="right">98.92</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">15</TD>
+<TD class="right border-right-double">98.88</TD>
+<TD class="right border-right-single">30</TD>
+<TD class="right">99.06</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">25</TD>
+<TD class="right border-right-double">99.00</TD>
+<TD class="right border-right-single">45</TD>
+<TD class="right">99.14</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">37.5</TD>
+<TD class="right border-right-double">99.10</TD>
+<TD class="right border-right-single">75</TD>
+<TD class="right">99.22</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">50</TD>
+<TD class="right border-right-double">99.15</TD>
+<TD class="right border-right-single">112.5</TD>
+<TD class="right">99.29</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">75</TD>
+<TD class="right border-right-double">99.23</TD>
+<TD class="right border-right-single">150</TD>
+<TD class="right">99.33</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">100</TD>
+<TD class="right border-right-double">99.29</TD>
+<TD class="right border-right-single">225</TD>
+<TD class="right">99.38</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">167</TD>
+<TD class="right border-right-double">99.46</TD>
+<TD class="right border-right-single">300</TD>
+<TD class="right">99.42</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">250</TD>
+<TD class="right border-right-double">99.51</TD>
+<TD class="right border-right-single">500</TD>
+<TD class="right">99.38</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">333</TD>
+<TD class="right border-right-double">99.54</TD>
+<TD class="right border-right-single">750</TD>
+<TD class="right">99.43</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">500</TD>
+<TD class="right border-right-double">99.59</TD>
+<TD class="right border-right-single">1000</TD>
+<TD class="right">99.46</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">667</TD>
+<TD class="right border-right-double">99.62</TD>
+<TD class="right border-right-single">1500</TD>
+<TD class="right">99.51</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">833</TD>
+<TD class="right border-right-double">99.64</TD>
+<TD class="right border-right-single">2000</TD>
+<TD class="right">99.53</TD>
+</TR>
+<TR>
+<TD class="right border-right-single"> </TD>
+<TD class="right border-right-double"></TD>
+<TD class="right border-right-single">2500</TD>
+<TD class="right">99.55</TD>
+</TR>
+<TR>
+<TD class="right border-right-single"> </TD>
+<TD class="right border-right-double"></TD>
+<TD class="right border-right-single">3750</TD>
+<TD class="right">99.54</TD>
+</TR>
+<TR>
+<TD class="right border-bottom-single border-right-single"> </TD>
+<TD class="right border-bottom-single border-right-double"></TD>
+<TD class="right border-bottom-single border-right-single">5000</TD>
+<TD class="right border-bottom-single">99.53
+</TD>
+</TR>
+</TBODY>
+<TFOOT><TR><TD colspan="4"><strong class="minor-caps">Note:</strong> All efficiency values are at 50 percent of nameplate-rated load, determined according to the DOE Test Method for Measuring the Energy Consumption of Distribution Transformers under appendix A to this subpart K.</TD></TR></TFOOT></TABLE>
+</DIV></DIV>
+<P>(4) The efficiency of a submersible distribution transformer, manufactured on or after April 23, 2029, shall be no less than that required for their kVA rating in the following table. Submersible distribution transformers with kVA ratings not appearing in the table shall have their minimum efficiency level determined by linear interpolation of the kVA and efficiency values immediately above and below that kVA rating.</P>
+<DIV width="100%"><DIV class="gpotbl_div">
+<TABLE border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<CAPTION><P class="title">Table 7 to Paragraph (<E T="01">b</E>)(4)</P></CAPTION>
+<THEAD>
+<TR>
+<TH colspan="2" class="center border-top-single border-bottom-single border-right-double">Single-phase</TH>
+<TH colspan="2" class="center border-top-single border-bottom-single">Three-phase</TH>
+</TR>
+<TR>
+<TH class="center border-bottom-single border-right-single">kVA</TH>
+<TH class="center border-bottom-single border-right-double">Efficiency
+<br></br>(%)</TH>
+<TH class="center border-bottom-single border-right-single">kVA</TH>
+<TH class="center border-bottom-single">Efficiency
+<br></br>(%)</TH>
+</TR>
+</THEAD>
+<TBODY>
+<TR>
+<TD class="right border-right-single">10</TD>
+<TD class="right border-right-double">98.70</TD>
+<TD class="right border-right-single">15</TD>
+<TD class="right">98.65</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">15</TD>
+<TD class="right border-right-double">98.82</TD>
+<TD class="right border-right-single">30</TD>
+<TD class="right">98.83</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">25</TD>
+<TD class="right border-right-double">98.95</TD>
+<TD class="right border-right-single">45</TD>
+<TD class="right">98.92</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">37.5</TD>
+<TD class="right border-right-double">99.05</TD>
+<TD class="right border-right-single">75</TD>
+<TD class="right">99.03</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">50</TD>
+<TD class="right border-right-double">99.11</TD>
+<TD class="right border-right-single">112.5</TD>
+<TD class="right">99.11</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">75</TD>
+<TD class="right border-right-double">99.19</TD>
+<TD class="right border-right-single">150</TD>
+<TD class="right">99.16</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">100</TD>
+<TD class="right border-right-double">99.25</TD>
+<TD class="right border-right-single">225</TD>
+<TD class="right">99.23</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">167</TD>
+<TD class="right border-right-double">99.33</TD>
+<TD class="right border-right-single">300</TD>
+<TD class="right">99.27</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">250</TD>
+<TD class="right border-right-double">99.39</TD>
+<TD class="right border-right-single">500</TD>
+<TD class="right">99.35</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">333</TD>
+<TD class="right border-right-double">99.43</TD>
+<TD class="right border-right-single">750</TD>
+<TD class="right">99.40</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">500</TD>
+<TD class="right border-right-double">99.49</TD>
+<TD class="right border-right-single">1000</TD>
+<TD class="right">99.43</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">667</TD>
+<TD class="right border-right-double">99.52</TD>
+<TD class="right border-right-single">1500</TD>
+<TD class="right">99.48</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">833</TD>
+<TD class="right border-right-double">99.55</TD>
+<TD class="right border-right-single">2000</TD>
+<TD class="right">99.51</TD>
+</TR>
+<TR>
+<TD class="right border-bottom-single border-right-single"> </TD>
+<TD class="right border-bottom-single border-right-double"></TD>
+<TD class="right border-bottom-single border-right-single">2500</TD>
+<TD class="right border-bottom-single">99.53
+</TD>
+</TR>
+</TBODY>
+<TFOOT><TR><TD colspan="4"><strong class="minor-caps">Note:</strong> All efficiency values are at 50 percent of nameplate-rated load, determined according to the DOE Test—Procedure, appendix A to this subpart K.</TD></TR></TFOOT></TABLE>
+</DIV></DIV>
+<P>(c) <I>Medium-Voltage Dry-Type Distribution Transformers.</I> (1) The efficiency of a medium-voltage dry-type distribution transformer manufactured on or after January 1, 2010, but before January 1, 2016, shall be no less than that required for their kVA and BIL rating in the table below. Medium-voltage dry-type distribution transformers with kVA ratings not appearing in the table shall have their minimum efficiency level determined by linear interpolation of the kVA and efficiency values immediately above and below that kVA rating.</P>
+<DIV width="100%"><DIV class="gpotbl_div">
+<TABLE border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<THEAD>
+<TR>
+<TH colspan="4" class="center border-top-single border-bottom-single border-right-double">Single-phase</TH>
+<TH colspan="4" class="center border-top-single border-bottom-single">Three-phase</TH>
+</TR>
+<TR>
+<TH rowspan="3" class="center border-bottom-single border-right-single">kVA</TH>
+<TH colspan="3" class="center border-bottom-single border-right-double">BIL*</TH>
+<TH rowspan="3" class="center border-bottom-single border-right-single">kVA</TH>
+<TH colspan="3" class="center border-bottom-single">BIL</TH>
+</TR>
+<TR>
+<TH class="center border-bottom-single border-right-single">20-45 kV</TH>
+<TH class="center border-bottom-single border-right-single">46-95 kV</TH>
+<TH class="center border-bottom-single border-right-double">≥96 kV</TH>
+<TH class="center border-bottom-single border-right-single">20-45 kV</TH>
+<TH class="center border-bottom-single border-right-single">46-95 kV</TH>
+<TH class="center border-bottom-single">≥96 kV</TH>
+</TR>
+<TR>
+<TH class="center border-bottom-single border-right-single">Efficiency<br></br>(%)</TH>
+<TH class="center border-bottom-single border-right-single">Efficiency<br></br>(%)</TH>
+<TH class="center border-bottom-single border-right-double">Efficiency<br></br>(%)</TH>
+<TH class="center border-bottom-single border-right-single">Efficiency<br></br>(%)</TH>
+<TH class="center border-bottom-single border-right-single">Efficiency<br></br>(%)</TH>
+<TH class="center border-bottom-single">Efficiency<br></br>(%)</TH>
+</TR>
+</THEAD>
+<TBODY>
+<TR>
+<TD class="left border-right-single">15</TD>
+<TD class="right border-right-single">98.10</TD>
+<TD class="right border-right-single">97.86</TD>
+<TD class="right border-right-double"></TD>
+<TD class="left border-right-single">15</TD>
+<TD class="right border-right-single">97.50</TD>
+<TD class="right border-right-single">97.18</TD>
+<TD class="right"></TD>
+</TR>
+<TR>
+<TD class="left border-right-single">25</TD>
+<TD class="right border-right-single">98.33</TD>
+<TD class="right border-right-single">98.12</TD>
+<TD class="right border-right-double"></TD>
+<TD class="left border-right-single">30</TD>
+<TD class="right border-right-single">97.90</TD>
+<TD class="right border-right-single">97.63</TD>
+<TD class="right"></TD>
+</TR>
+<TR>
+<TD class="left border-right-single">37.5</TD>
+<TD class="right border-right-single">98.49</TD>
+<TD class="right border-right-single">98.30</TD>
+<TD class="right border-right-double"></TD>
+<TD class="left border-right-single">45</TD>
+<TD class="right border-right-single">98.10</TD>
+<TD class="right border-right-single">97.86</TD>
+<TD class="right"></TD>
+</TR>
+<TR>
+<TD class="left border-right-single">50</TD>
+<TD class="right border-right-single">98.60</TD>
+<TD class="right border-right-single">98.42</TD>
+<TD class="right border-right-double"></TD>
+<TD class="left border-right-single">75</TD>
+<TD class="right border-right-single">98.33</TD>
+<TD class="right border-right-single">98.12</TD>
+<TD class="right"></TD>
+</TR>
+<TR>
+<TD class="left border-right-single">75</TD>
+<TD class="right border-right-single">98.73</TD>
+<TD class="right border-right-single">98.57</TD>
+<TD class="right border-right-double">98.53</TD>
+<TD class="left border-right-single">112.5</TD>
+<TD class="right border-right-single">98.49</TD>
+<TD class="right border-right-single">98.30</TD>
+<TD class="right"></TD>
+</TR>
+<TR>
+<TD class="left border-right-single">100</TD>
+<TD class="right border-right-single">98.82</TD>
+<TD class="right border-right-single">98.67</TD>
+<TD class="right border-right-double">98.63</TD>
+<TD class="left border-right-single">150</TD>
+<TD class="right border-right-single">98.60</TD>
+<TD class="right border-right-single">98.42</TD>
+<TD class="right"></TD>
+</TR>
+<TR>
+<TD class="left border-right-single">167</TD>
+<TD class="right border-right-single">98.96</TD>
+<TD class="right border-right-single">98.83</TD>
+<TD class="right border-right-double">98.80</TD>
+<TD class="left border-right-single">225</TD>
+<TD class="right border-right-single">98.73</TD>
+<TD class="right border-right-single">98.57</TD>
+<TD class="right">98.53</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">250</TD>
+<TD class="right border-right-single">99.07</TD>
+<TD class="right border-right-single">98.95</TD>
+<TD class="right border-right-double">98.91</TD>
+<TD class="left border-right-single">300</TD>
+<TD class="right border-right-single">98.82</TD>
+<TD class="right border-right-single">98.67</TD>
+<TD class="right">98.63</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">333</TD>
+<TD class="right border-right-single">99.14</TD>
+<TD class="right border-right-single">99.03</TD>
+<TD class="right border-right-double">98.99</TD>
+<TD class="left border-right-single">500</TD>
+<TD class="right border-right-single">98.96</TD>
+<TD class="right border-right-single">98.83</TD>
+<TD class="right">98.80</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">500</TD>
+<TD class="right border-right-single">99.22</TD>
+<TD class="right border-right-single">99.12</TD>
+<TD class="right border-right-double">99.09</TD>
+<TD class="left border-right-single">750</TD>
+<TD class="right border-right-single">99.07</TD>
+<TD class="right border-right-single">98.95</TD>
+<TD class="right">98.91</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">667</TD>
+<TD class="right border-right-single">99.27</TD>
+<TD class="right border-right-single">99.18</TD>
+<TD class="right border-right-double">99.15</TD>
+<TD class="left border-right-single">1000</TD>
+<TD class="right border-right-single">99.14</TD>
+<TD class="right border-right-single">99.03</TD>
+<TD class="right">98.99</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">833</TD>
+<TD class="right border-right-single">99.31</TD>
+<TD class="right border-right-single">99.23</TD>
+<TD class="right border-right-double">99.20</TD>
+<TD class="left border-right-single">1500</TD>
+<TD class="right border-right-single">99.22</TD>
+<TD class="right border-right-single">99.12</TD>
+<TD class="right">99.09</TD>
+</TR>
+<TR>
+<TD class="left border-right-single"></TD>
+<TD class="right border-right-single"></TD>
+<TD class="right border-right-single"></TD>
+<TD class="right border-right-double"></TD>
+<TD class="left border-right-single">2000</TD>
+<TD class="right border-right-single">99.27</TD>
+<TD class="right border-right-single">99.18</TD>
+<TD class="right">99.15</TD>
+</TR>
+<TR>
+<TD class="left border-bottom-single border-right-single"></TD>
+<TD class="right border-bottom-single border-right-single"></TD>
+<TD class="right border-bottom-single border-right-single"></TD>
+<TD class="right border-bottom-single border-right-double"></TD>
+<TD class="left border-bottom-single border-right-single">2500</TD>
+<TD class="right border-bottom-single border-right-single">99.31</TD>
+<TD class="right border-bottom-single border-right-single">99.23</TD>
+<TD class="right border-bottom-single">99.20
+</TD>
+</TR>
+</TBODY>
+<TFOOT><TR><TD colspan="8">* BIL means basic impulse insulation level.</TD></TR></TFOOT></TABLE>
+</DIV></DIV>
+<NOTE>
+<HED>Note 5 to paragraph (<E T="01">c</E>)(1):</HED>
+<P>All efficiency values are at 50 percent per-unit load.</P></NOTE>
+<P>(2) The efficiency of a medium-voltage dry-type distribution transformer manufactured on or after January 1, 2016, but before April 23, 2029, shall be no less than that required for their kVA and BIL rating in the following table. Medium-voltage dry-type distribution transformers with kVA ratings not appearing in the table shall have their minimum efficiency level determined by linear interpolation of the kVA and efficiency values immediately above and below that kVA rating.</P>
+<DIV width="100%"><DIV class="gpotbl_div">
+<TABLE border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<CAPTION><P class="title">Table 9 to Paragraph (<E T="01">c</E>)(2)</P></CAPTION>
+<THEAD>
+<TR>
+<TH rowspan="4" class="center border-top-single border-bottom-single border-right-single">kVA</TH>
+<TH colspan="3" class="center border-top-single border-bottom-single border-right-double">Single-phase</TH>
+<TH rowspan="4" class="center border-top-single border-bottom-single border-right-single">kVA</TH>
+<TH colspan="3" class="center border-top-single border-bottom-single">Three-phase</TH>
+</TR>
+<TR>
+<TH colspan="3" class="center border-bottom-single border-right-double">BIL <sup>1</sup></TH>
+<TH colspan="3" class="center border-bottom-single">BIL</TH>
+</TR>
+<TR>
+<TH class="center border-bottom-single border-right-single">20-45 kV</TH>
+<TH class="center border-bottom-single border-right-single">46-95 kV</TH>
+<TH class="center border-bottom-single border-right-double">≥96 kV</TH>
+<TH class="center border-bottom-single border-right-single">20-45 kV</TH>
+<TH class="center border-bottom-single border-right-single">46-95 kV</TH>
+<TH class="center border-bottom-single">≥96 kV</TH>
+</TR>
+<TR>
+<TH class="center border-bottom-single border-right-single">Efficiency
+<br></br>(%)</TH>
+<TH class="center border-bottom-single border-right-single">Efficiency
+<br></br>(%)</TH>
+<TH class="center border-bottom-single border-right-double">Efficiency
+<br></br>(%)</TH>
+<TH class="center border-bottom-single border-right-single">Efficiency
+<br></br>(%)</TH>
+<TH class="center border-bottom-single border-right-single">Efficiency
+<br></br>(%)</TH>
+<TH class="center border-bottom-single">Efficiency
+<br></br>(%)</TH>
+</TR>
+</THEAD>
+<TBODY>
+<TR>
+<TD class="right border-right-single">15</TD>
+<TD class="right border-right-single">98.10</TD>
+<TD class="right border-right-single">97.86</TD>
+<TD class="right border-right-double"></TD>
+<TD class="right border-right-single">15</TD>
+<TD class="right border-right-single">97.50</TD>
+<TD class="right border-right-single">97.18</TD>
+<TD class="right"></TD>
+</TR>
+<TR>
+<TD class="right border-right-single">25</TD>
+<TD class="right border-right-single">98.33</TD>
+<TD class="right border-right-single">98.12</TD>
+<TD class="right border-right-double"></TD>
+<TD class="right border-right-single">30</TD>
+<TD class="right border-right-single">97.90</TD>
+<TD class="right border-right-single">97.63</TD>
+<TD class="right"></TD>
+</TR>
+<TR>
+<TD class="right border-right-single">37.5</TD>
+<TD class="right border-right-single">98.49</TD>
+<TD class="right border-right-single">98.30</TD>
+<TD class="right border-right-double"></TD>
+<TD class="right border-right-single">45</TD>
+<TD class="right border-right-single">98.10</TD>
+<TD class="right border-right-single">97.86</TD>
+<TD class="right"></TD>
+</TR>
+<TR>
+<TD class="right border-right-single">50</TD>
+<TD class="right border-right-single">98.60</TD>
+<TD class="right border-right-single">98.42</TD>
+<TD class="right border-right-double"></TD>
+<TD class="right border-right-single">75</TD>
+<TD class="right border-right-single">98.33</TD>
+<TD class="right border-right-single">98.13</TD>
+<TD class="right"></TD>
+</TR>
+<TR>
+<TD class="right border-right-single">75</TD>
+<TD class="right border-right-single">98.73</TD>
+<TD class="right border-right-single">98.57</TD>
+<TD class="right border-right-double">98.53</TD>
+<TD class="right border-right-single">112.5</TD>
+<TD class="right border-right-single">98.52</TD>
+<TD class="right border-right-single">98.36</TD>
+<TD class="right"></TD>
+</TR>
+<TR>
+<TD class="right border-right-single">100</TD>
+<TD class="right border-right-single">98.82</TD>
+<TD class="right border-right-single">98.67</TD>
+<TD class="right border-right-double">98.63</TD>
+<TD class="right border-right-single">150</TD>
+<TD class="right border-right-single">98.65</TD>
+<TD class="right border-right-single">98.51</TD>
+<TD class="right"></TD>
+</TR>
+<TR>
+<TD class="right border-right-single">167</TD>
+<TD class="right border-right-single">98.96</TD>
+<TD class="right border-right-single">98.83</TD>
+<TD class="right border-right-double">98.80</TD>
+<TD class="right border-right-single">225</TD>
+<TD class="right border-right-single">98.82</TD>
+<TD class="right border-right-single">98.69</TD>
+<TD class="right">98.57</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">250</TD>
+<TD class="right border-right-single">99.07</TD>
+<TD class="right border-right-single">98.95</TD>
+<TD class="right border-right-double">98.91</TD>
+<TD class="right border-right-single">300</TD>
+<TD class="right border-right-single">98.93</TD>
+<TD class="right border-right-single">98.81</TD>
+<TD class="right">98.69</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">333</TD>
+<TD class="right border-right-single">99.14</TD>
+<TD class="right border-right-single">99.03</TD>
+<TD class="right border-right-double">98.99</TD>
+<TD class="right border-right-single">500</TD>
+<TD class="right border-right-single">99.09</TD>
+<TD class="right border-right-single">98.99</TD>
+<TD class="right">98.89</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">500</TD>
+<TD class="right border-right-single">99.22</TD>
+<TD class="right border-right-single">99.12</TD>
+<TD class="right border-right-double">99.09</TD>
+<TD class="right border-right-single">750</TD>
+<TD class="right border-right-single">99.21</TD>
+<TD class="right border-right-single">99.12</TD>
+<TD class="right">99.02</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">667</TD>
+<TD class="right border-right-single">99.27</TD>
+<TD class="right border-right-single">99.18</TD>
+<TD class="right border-right-double">99.15</TD>
+<TD class="right border-right-single">1000</TD>
+<TD class="right border-right-single">99.28</TD>
+<TD class="right border-right-single">99.20</TD>
+<TD class="right">99.11</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">833</TD>
+<TD class="right border-right-single">99.31</TD>
+<TD class="right border-right-single">99.23</TD>
+<TD class="right border-right-double">99.20</TD>
+<TD class="right border-right-single">1500</TD>
+<TD class="right border-right-single">99.37</TD>
+<TD class="right border-right-single">99.30</TD>
+<TD class="right">99.21</TD>
+</TR>
+<TR>
+<TD class="right border-right-single"></TD>
+<TD class="right border-right-single"></TD>
+<TD class="right border-right-single"></TD>
+<TD class="right border-right-double"></TD>
+<TD class="right border-right-single">2000</TD>
+<TD class="right border-right-single">99.43</TD>
+<TD class="right border-right-single">99.36</TD>
+<TD class="right">99.28</TD>
+</TR>
+<TR>
+<TD class="right border-bottom-single border-right-single"></TD>
+<TD class="right border-bottom-single border-right-single"></TD>
+<TD class="right border-bottom-single border-right-single"></TD>
+<TD class="right border-bottom-single border-right-double"></TD>
+<TD class="right border-bottom-single border-right-single">2500</TD>
+<TD class="right border-bottom-single border-right-single">99.47</TD>
+<TD class="right border-bottom-single border-right-single">99.41</TD>
+<TD class="right border-bottom-single">99.33
+</TD>
+</TR>
+</TBODY>
+<TFOOT><TR><TD colspan="8"><sup>1</sup> BIL means basic impulse insulation level.
+</TD></TR><TR><TD colspan="8"><strong class="minor-caps">Note:</strong> All efficiency values are at 50 percent of nameplate rated load, determined according to the DOE Test Method for Measuring the Energy Consumption of Distribution Transformers under appendix A to this subpart K.</TD></TR></TFOOT></TABLE>
+</DIV></DIV>
+<P>(3) The efficiency of a medium-voltage dry-type distribution transformer manufactured on or after April 23, 2029, shall be no less than that required for their kVA and BIL rating in the following table. Medium-voltage dry-type distribution transformers with kVA ratings not appearing in the table shall have their minimum efficiency level determined by linear interpolation of the kVA and efficiency values immediately above and below that kVA rating.</P>
+<DIV width="100%"><DIV class="gpotbl_div">
+<TABLE border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<CAPTION><P class="title">Table 10 to Paragraph (<E T="01">c</E>)(3)</P></CAPTION>
+<THEAD>
+<TR>
+<TH rowspan="4" class="center border-top-single border-bottom-single border-right-single">kVA</TH>
+<TH colspan="3" class="center border-top-single border-bottom-single border-right-double">Single-phase</TH>
+<TH rowspan="4" class="center border-top-single border-bottom-single border-right-single">kVA</TH>
+<TH colspan="3" class="center border-top-single border-bottom-single">Three-phase</TH>
+</TR>
+<TR>
+<TH colspan="3" class="center border-bottom-single border-right-double">BIL <sup>1</sup></TH>
+<TH colspan="3" class="center border-bottom-single">BIL</TH>
+</TR>
+<TR>
+<TH class="center border-bottom-single border-right-single">20-45 kV</TH>
+<TH class="center border-bottom-single border-right-single">46-95 kV</TH>
+<TH class="center border-bottom-single border-right-double">≥96 kV</TH>
+<TH class="center border-bottom-single border-right-single">20-45 kV</TH>
+<TH class="center border-bottom-single border-right-single">46-95 kV</TH>
+<TH class="center border-bottom-single">≥96 kV</TH>
+</TR>
+<TR>
+<TH class="center border-bottom-single border-right-single">Efficiency
+<br></br>(%)</TH>
+<TH class="center border-bottom-single border-right-single">Efficiency
+<br></br>(%)</TH>
+<TH class="center border-bottom-single border-right-double">Efficiency
+<br></br>(%)</TH>
+<TH class="center border-bottom-single border-right-single">Efficiency
+<br></br>(%)</TH>
+<TH class="center border-bottom-single border-right-single">Efficiency
+<br></br>(%)</TH>
+<TH class="center border-bottom-single">Efficiency
+<br></br>(%)</TH>
+</TR>
+</THEAD>
+<TBODY>
+<TR>
+<TD class="right border-right-single">15</TD>
+<TD class="right border-right-single">98.29</TD>
+<TD class="right border-right-single">98.07</TD>
+<TD class="right border-right-double"></TD>
+<TD class="right border-right-single">15</TD>
+<TD class="right border-right-single">97.75</TD>
+<TD class="right border-right-single">97.46</TD>
+<TD class="right"></TD>
+</TR>
+<TR>
+<TD class="right border-right-single">25</TD>
+<TD class="right border-right-single">98.50</TD>
+<TD class="right border-right-single">98.31</TD>
+<TD class="right border-right-double"></TD>
+<TD class="right border-right-single">30</TD>
+<TD class="right border-right-single">98.11</TD>
+<TD class="right border-right-single">97.87</TD>
+<TD class="right"></TD>
+</TR>
+<TR>
+<TD class="right border-right-single">37.5</TD>
+<TD class="right border-right-single">98.64</TD>
+<TD class="right border-right-single">98.47</TD>
+<TD class="right border-right-double"></TD>
+<TD class="right border-right-single">45</TD>
+<TD class="right border-right-single">98.29</TD>
+<TD class="right border-right-single">98.07</TD>
+<TD class="right"></TD>
+</TR>
+<TR>
+<TD class="right border-right-single">50</TD>
+<TD class="right border-right-single">98.74</TD>
+<TD class="right border-right-single">98.58</TD>
+<TD class="right border-right-double"></TD>
+<TD class="right border-right-single">75</TD>
+<TD class="right border-right-single">98.50</TD>
+<TD class="right border-right-single">98.32</TD>
+<TD class="right"></TD>
+</TR>
+<TR>
+<TD class="right border-right-single">75</TD>
+<TD class="right border-right-single">98.86</TD>
+<TD class="right border-right-single">98.71</TD>
+<TD class="right border-right-double">98.68</TD>
+<TD class="right border-right-single">112.5</TD>
+<TD class="right border-right-single">98.67</TD>
+<TD class="right border-right-single">98.52</TD>
+<TD class="right"></TD>
+</TR>
+<TR>
+<TD class="right border-right-single">100</TD>
+<TD class="right border-right-single">98.94</TD>
+<TD class="right border-right-single">98.80</TD>
+<TD class="right border-right-double">98.77</TD>
+<TD class="right border-right-single">150</TD>
+<TD class="right border-right-single">98.79</TD>
+<TD class="right border-right-single">98.66</TD>
+<TD class="right"></TD>
+</TR>
+<TR>
+<TD class="right border-right-single">167</TD>
+<TD class="right border-right-single">99.06</TD>
+<TD class="right border-right-single">98.95</TD>
+<TD class="right border-right-double">98.92</TD>
+<TD class="right border-right-single">225</TD>
+<TD class="right border-right-single">98.94</TD>
+<TD class="right border-right-single">98.82</TD>
+<TD class="right">98.71</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">250</TD>
+<TD class="right border-right-single">99.16</TD>
+<TD class="right border-right-single">99.06</TD>
+<TD class="right border-right-double">99.02</TD>
+<TD class="right border-right-single">300</TD>
+<TD class="right border-right-single">99.04</TD>
+<TD class="right border-right-single">98.93</TD>
+<TD class="right">98.82</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">333</TD>
+<TD class="right border-right-single">99.23</TD>
+<TD class="right border-right-single">99.13</TD>
+<TD class="right border-right-double">99.09</TD>
+<TD class="right border-right-single">500</TD>
+<TD class="right border-right-single">99.18</TD>
+<TD class="right border-right-single">99.09</TD>
+<TD class="right">99.00</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">500</TD>
+<TD class="right border-right-single">99.30</TD>
+<TD class="right border-right-single">99.21</TD>
+<TD class="right border-right-double">99.18</TD>
+<TD class="right border-right-single">750</TD>
+<TD class="right border-right-single">99.29</TD>
+<TD class="right border-right-single">99.21</TD>
+<TD class="right">99.12</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">667</TD>
+<TD class="right border-right-single">99.34</TD>
+<TD class="right border-right-single">99.26</TD>
+<TD class="right border-right-double">99.24</TD>
+<TD class="right border-right-single">1000</TD>
+<TD class="right border-right-single">99.35</TD>
+<TD class="right border-right-single">99.28</TD>
+<TD class="right">99.20</TD>
+</TR>
+<TR>
+<TD class="right border-right-single">833</TD>
+<TD class="right border-right-single">99.38</TD>
+<TD class="right border-right-single">99.31</TD>
+<TD class="right border-right-double">99.28</TD>
+<TD class="right border-right-single">1500</TD>
+<TD class="right border-right-single">99.43</TD>
+<TD class="right border-right-single">99.37</TD>
+<TD class="right">99.29</TD>
+</TR>
+<TR>
+<TD class="right border-right-single"></TD>
+<TD class="right border-right-single"></TD>
+<TD class="right border-right-single"></TD>
+<TD class="right border-right-double"></TD>
+<TD class="right border-right-single">2000</TD>
+<TD class="right border-right-single">99.49</TD>
+<TD class="right border-right-single">99.42</TD>
+<TD class="right">99.35</TD>
+</TR>
+<TR>
+<TD class="right border-right-single"></TD>
+<TD class="right border-right-single"></TD>
+<TD class="right border-right-single"></TD>
+<TD class="right border-right-double"></TD>
+<TD class="right border-right-single">2500</TD>
+<TD class="right border-right-single">99.52</TD>
+<TD class="right border-right-single">99.47</TD>
+<TD class="right">99.40</TD>
+</TR>
+<TR>
+<TD class="right border-right-single"></TD>
+<TD class="right border-right-single"></TD>
+<TD class="right border-right-single"></TD>
+<TD class="right border-right-double"></TD>
+<TD class="right border-right-single">3750</TD>
+<TD class="right border-right-single">99.50</TD>
+<TD class="right border-right-single">99.44</TD>
+<TD class="right">99.40</TD>
+</TR>
+<TR>
+<TD class="right border-bottom-single border-right-single"></TD>
+<TD class="right border-bottom-single border-right-single"></TD>
+<TD class="right border-bottom-single border-right-single"></TD>
+<TD class="right border-bottom-single border-right-double"></TD>
+<TD class="right border-bottom-single border-right-single">5000</TD>
+<TD class="right border-bottom-single border-right-single">99.48</TD>
+<TD class="right border-bottom-single border-right-single">99.43</TD>
+<TD class="right border-bottom-single">99.39
+</TD>
+</TR>
+</TBODY>
+<TFOOT><TR><TD colspan="8"><sup>1</sup> BIL means basic impulse insulation level/
+</TD></TR><TR><TD colspan="8"><strong class="minor-caps">Note:</strong> All efficiency values are at 50 percent of nameplate rated load, determined according to the DOE Test Method for Measuring the Energy Consumption of Distribution Transformers under appendix A to this subpart K.</TD></TR></TFOOT></TABLE>
+</DIV></DIV>
+<P>(d) <I>Mining Distribution Transformers.</I> [Reserved]</P>
+<P>(e) <I>Severability.</I> The provisions of paragraphs (a) through (d) of this section are separate and severable from one another. Should a court of competent jurisdiction hold any provision(s) of this section to be stayed or invalid, such action shall not affect any other provision of this section.</P>
+<CITA TYPE="N">[78 FR 23433, Apr. 18, 2013, as amended at 86 FR 51252, Sept. 14, 2021; 89 FR 30040, Apr. 22, 2024]
+</CITA>
+</DIV8>
